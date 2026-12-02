@@ -13,6 +13,12 @@
         "Thumbnail": "/images/members/kandes_icon.png",
         "Description": "任天堂のゲームが好きです",
         "Tags": ["Unity", "C#", "Python"]
+      },
+      {
+        "Name": "そーす",
+        "Thumbnail": "/images/members/hgwrs16.png",
+        "Description": "ゲームのおもしろさを追求!",
+        "Tags": ["Godot", "JavaScript","Astro"]
       }
     ]
   }, 
