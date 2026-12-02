@@ -13,6 +13,12 @@
         "Thumbnail": "/images/members/kandes_icon.png",
         "Description": "任天堂のゲームが好きです",
         "Tags": ["Unity", "C#", "Python"]
+      },
+      {
+        "Name": "Azure_Comet",
+        "Thumbnail": "/images/members/azure_comet.png",
+        "Description": "なんでも自作したい人です",
+        "Tags": ["Unity", "C#", "DTM"]
       }
     ]
   }, 
