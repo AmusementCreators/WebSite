@@ -15,6 +15,12 @@
         "Tags": ["Unity", "C#", "Python"]
       },
       {
+        "Name": "Azure_Comet",
+        "Thumbnail": "/images/members/azure_comet.png",
+        "Description": "なんでも自作したい人です",
+        "Tags": ["Unity", "C#", "DTM"]
+      },
+      {
         "Name": "そーす",
         "Thumbnail": "/images/members/hgwrs16.png",
         "Description": "ゲームのおもしろさを追求!",
