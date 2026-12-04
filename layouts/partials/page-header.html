@@ -1,4 +1,4 @@
-{{ $featured_image := .Params.featured_image | default "/images/hero.png"}}
+{{ $featured_image := partial "header-image" . }}
 {{/* Trimming the slash and adding absURL make sure the image works no matter where our site lives */}}
 {{ $featured_image := (trim $featured_image "/") | absURL }}
 <header class="cover bg-top" style="background-image: url('{{ $featured_image }}');">
