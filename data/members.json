@@ -25,6 +25,12 @@
         "Thumbnail": "/images/members/hgwrs16.png",
         "Description": "ゲームのおもしろさを追求!",
         "Tags": ["Godot", "JavaScript","Astro"]
+      },
+      {
+        "Name": "KM",
+        "Thumbnail": "/images/members/Km.PNG",
+        "Description": "ドット絵・レトロゲームが好きです。",
+        "Tags": ["Godot"]
       }
     ]
   }, 
