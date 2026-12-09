@@ -50,12 +50,12 @@
         "Tags": ["Unity"]
       },
       {
-        "Name": "Nietz(にゐつ)",
+        "Name": "Nietz",
 
         "Thumbnail": "/images/members/nietz.jpg",
 
         "Description": "趣味でゲーム作るひと。\n期待はしない方がよさそう。",
-        "Tags": ["Unity", "Python", "MSX"]
+        "Tags": ["Unity", "Python", "LOVE", "MSX"]
       },
       {
         "Name": "外川 始",
