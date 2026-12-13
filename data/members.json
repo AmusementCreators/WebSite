@@ -31,6 +31,12 @@
         "Thumbnail": "/images/members/Km.PNG",
         "Description": "ドット絵・レトロゲームが好きです。",
         "Tags": ["Godot"]
+      },
+      {
+        "Name": "NetosisDev",
+        "Thumbnail": "/images/members/netosisdev.png",
+        "Description": "世界観を考えたり、物語を作ったりするのが好きです。",
+        "Tags": ["Godot", "Blender", "C++"]
       }
     ]
   }, 
