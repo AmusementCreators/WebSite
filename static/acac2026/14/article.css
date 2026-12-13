@@ -1,0 +1,113 @@
+/* この記事の中だけで配色と組み方を変える。 */
+html:has(#netosis-14), body:has(#netosis-14) {
+  background-color: #101314;
+  overscroll-behavior-y: none;
+}
+body:has(#netosis-14) header.cover {
+  background: #101314 !important;
+}
+body:has(#netosis-14) header.cover > div { background: transparent; padding-bottom: 0; }
+body:has(#netosis-14) header.cover .pv6:empty { display: none; }
+body:has(#netosis-14) header.cover .pv6 { padding-block: 0; }
+#post:has(#netosis-14) {
+  --mincho: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+  --paper: #e0dfd7;
+  --grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.79' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+  display: block;
+  max-width: none;
+  padding: 0;
+  color: var(--paper);
+  background: var(--grain), radial-gradient(ellipse at 50% 0, #232a2c, #111415 58%, #080a0b) fixed;
+}
+#post:has(#netosis-14) :is(#post-header, #post-content, aside) {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 max(6%, (100% - 41rem) / 2);
+  color: inherit;
+}
+#post:has(#netosis-14) #post-header {
+  padding-block: clamp(4rem, 15vh, 11rem) 1rem;
+  color: #acb2b2;
+  text-align: center;
+  background: linear-gradient(#101314, transparent 75%);
+}
+#post:has(#netosis-14) #post-header h1 {
+  width: 9em;
+  max-width: 100%;
+  margin: 0 auto 1em;
+  font: 500 clamp(1.85rem, 9.3vw, 4.5rem)/1.55 var(--mincho);
+  color: #eae9df;
+  letter-spacing: .09em;
+  text-shadow: 0 0 1.4em #c2d3d34f;
+}
+#post:has(#netosis-14) #post-content { padding-bottom: 5rem; }
+#post:has(#netosis-14) #post-content a { color: #b3cbd1; text-underline-offset: .24em; }
+#post:has(#netosis-14) #post-content > :is(.tags, p) { text-align: center; font-size: .88rem; }
+#post:has(#netosis-14) aside { background: white; color: #222; }
+#netosis-14 {
+  margin: clamp(4rem, 12vh, 8rem) 0;
+  font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+  line-height: 2.08;
+  overflow-wrap: anywhere;
+}
+#netosis-14 p { margin: 1.65em 0; }
+#netosis-14 h3 {
+  margin: 4em 0 1.3em;
+  font: 500 1.35em/1.6 var(--mincho);
+  letter-spacing: .08em;
+  color: #ecebe3;
+}
+#netosis-14 h2 {
+  margin: clamp(7rem, 22vh, 15rem) auto 1.5em;
+  text-align: center;
+  font: 500 clamp(1.55rem, 5.6vw, 3rem)/1.5 var(--mincho);
+  letter-spacing: .1em;
+  color: #ecebe3;
+}
+#netosis-14 h2::before {
+  content: "";
+  display: block;
+  width: 1px;
+  height: clamp(4rem, 14vh, 9rem);
+  margin: 0 auto 1.25em;
+  background: linear-gradient(transparent, #899091);
+}
+#netosis-14 h2 small { display: block; font-size: .43em; letter-spacing: .35em; margin-top: .75em; color: #b8bcb9; }
+#netosis-14 h2.time { margin-top: 1em; font-size: clamp(1.35rem, 5vw, 2.55rem); letter-spacing: .03em; }
+#netosis-14 h2.time::before { display: none; }
+#netosis-14 figure { margin: 3em auto; }
+#netosis-14 figure.pause { margin: 16vh auto 0; }
+#netosis-14 img, #netosis-14 video { display: block; max-width: 100%; height: auto; margin: auto; }
+#netosis-14 figcaption { font-size: .86em; text-align: center; margin-top: .8em; color: #bfc3bf; }
+#netosis-14 :is(.panels, .pins) {
+  display: flex;
+  gap: 6px;
+  position: relative;
+  left: 50%;
+  width: min(96vw, 68rem);
+  margin-inline: max(-48vw, -34rem);
+}
+#netosis-14 .pins { display: grid; grid-template-columns: repeat(4, 1fr); }
+#netosis-14 .pins img { width: 100%; height: 100%; object-fit: cover; }
+#netosis-14 .pins a { aspect-ratio: 3 / 4; min-width: 0; min-height: 0; }
+@media (max-width: 42rem) {
+  #netosis-14 .pins { grid-template-columns: 1fr 1fr; }
+}
+#netosis-14 .panels a { flex: 1; min-width: 0; }
+#netosis-14 .panels img { width: 100%; height: 100%; object-fit: cover; }
+#netosis-14 .panels a:first-child { flex: .75; }
+#netosis-14 #shaders figcaption { margin: 0 auto .7em; }
+#netosis-14 #shaders strong { color: white; }
+#netosis-14 .switch { display: block; cursor: pointer; position: relative; }
+#netosis-14 .switch input { position: absolute; opacity: 0; }
+#netosis-14 .switch:focus-within { outline: 2px solid var(--paper); outline-offset: 4px; }
+#netosis-14 .switch span {
+  position: absolute; bottom: .7em; left: .7em;
+  padding: .25em .65em; background: #101010; color: white;
+  font: bold .8em/1.5 monospace;
+}
+#netosis-14 .switch img.on { position: absolute; inset: 0; }
+#netosis-14 .switch input:checked ~ span.off,
+#netosis-14 .switch input:not(:checked) ~ .on { opacity: 0; }
