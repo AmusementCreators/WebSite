@@ -31,6 +31,12 @@
         "Thumbnail": "/images/members/Km.PNG",
         "Description": "ドット絵・レトロゲームが好きです。",
         "Tags": ["Godot"]
+      },
+      {
+        "Name": "NetosisDev",
+        "Thumbnail": "/images/members/netosisdev.png",
+        "Description": "世界観を考えたり、物語を作ったりするのが好きです。",
+        "Tags": ["Godot", "Blender", "C++"]
       }
     ]
   }, 
@@ -50,12 +56,12 @@
         "Tags": ["Unity"]
       },
       {
-        "Name": "Nietz(にゐつ)",
+        "Name": "Nietz",
 
         "Thumbnail": "/images/members/nietz.jpg",
 
         "Description": "趣味でゲーム作るひと。\n期待はしない方がよさそう。",
-        "Tags": ["Unity", "Python", "MSX"]
+        "Tags": ["Unity", "Python", "LOVE", "MSX"]
       },
       {
         "Name": "外川 始",
