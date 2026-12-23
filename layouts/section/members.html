@@ -3,7 +3,7 @@
     <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">
       {{- .Content -}}
     </section>
-    {{ range hugo.Data.members }}
+    {{ range .Site.Data.members }}
       {{ with .Year }}
         <h1 class="flex-none"> {{ . }} 入部</h1>
       {{ else }}
