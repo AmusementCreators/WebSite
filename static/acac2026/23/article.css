@@ -1,0 +1,5 @@
+/* この記事 (#nietz-23 を含むページ) だけ本文を明朝体にする。 */
+#post:has(#nietz-23),
+#post:has(#nietz-23) #post-content {
+  font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", YuMincho, "游明朝", "BIZ UDPMincho", "MS PMincho", "Noto Serif JP", "Noto Serif CJK JP", serif;
+}
